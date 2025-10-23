@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo sobre la Trompeta 🎺</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">🎺 Trompeta Pro</h1>
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#info">Qué es</a></li>
+        <li><a href="#boquillas">Boquillas</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- SECCIÓN INICIO -->
+  <section id="inicio" class="inicio">
+    <div class="texto-inicio">
+      <h2 class="titulo-brillante">TODO SOBRE LA TROMPETA</h2>
+      <p class="subtexto">Descubre su historia, cómo tocarla y dominar su sonido dorado.</p>
+      <a href="#info" class="btn">Explorar 🎶</a>
+    </div>
+  </section>
+
+  <!-- SECCIÓN INFORMACIÓN -->
+  <section id="info" class="contenido">
+    <h2>¿Qué es la trompeta?</h2>
+    <p>La trompeta es un instrumento de viento-metal que produce sonido al vibrar los labios dentro de una boquilla. Es uno de los más antiguos y usados en orquestas, bandas y música popular.</p>
+    <p>Para tocar correctamente, es importante no forzar el labio, calentar antes de tocar y mantener una buena postura para lograr un sonido limpio y duradero.</p>
+  </section>
+
+  <!-- SECCIÓN BOQUILLAS -->
+  <section id="boquillas" class="contenido boquillas-section">
+    <h2>Tipos de Boquillas</h2>
+    <p>Las boquillas influyen directamente en la comodidad y el tipo de sonido que produce la trompeta. Aquí te mostramos algunas de las más populares:</p>
+
+    <div class="boquillas-grid">
+
+      <div class="boquilla-card" data-nombre="Bach 7C" data-info="Copa mediana, borde cómodo y fácil de controlar." data-precio-dolares="50" data-precio-soles="190" data-precio-euros="47">
+        <img src="IMG/Bach 7C.jpg" alt="Bach 7C">
+        <h3>Bach 7C</h3>
+        <p><strong>Características:</strong> Copa mediana, borde cómodo y fácil de controlar.</p>
+        <p><strong>Beneficio:</strong> Ideal para principiantes, sonido equilibrado y buena afinación.</p>
+      </div>
+
+      <div class="boquilla-card" data-nombre="Bach 3C" data-info="Copa un poco más grande que la 7C, mayor proyección." data-precio-dolares="55" data-precio-soles="210" data-precio-euros="52">
+        <img src="IMG/Bach 3C.jpg" alt="Bach 3C">
+        <h3>Bach 3C</h3>
+        <p><strong>Características:</strong> Copa un poco más grande que la 7C, mayor proyección.</p>
+        <p><strong>Beneficio:</strong> Recomendada para músicos intermedios; sonido más lleno y brillante.</p>
+      </div>
+
+      <div class="boquilla-card" data-nombre="Yamaha 11B4" data-info="Copa media con borde suave; buena respuesta." data-precio-dolares="60" data-precio-soles="230" data-precio-euros="57">
+        <img src="IMG/Yamaha 11B4.jpg" alt="Yamaha 11B4">
+        <h3>Yamaha 11B4</h3>
+        <p><strong>Características:</strong> Copa media con borde suave; buena respuesta.</p>
+        <p><strong>Beneficio:</strong> Perfecta para obtener un tono claro y flexible en cualquier estilo.</p>
+      </div>
+
+      <div class="boquilla-card" data-nombre="Schilke 14A4a" data-info="Copa poco profunda, borde afilado, gran precisión." data-precio-dolares="80" data-precio-soles="305" data-precio-euros="76">
+        <img src="IMG/Schilke 14A4a.jpg" alt="Schilke 14A4a">
+        <h3>Schilke 14A4a</h3>
+        <p><strong>Características:</strong> Copa poco profunda, borde afilado, gran precisión.</p>
+        <p><strong>Beneficio:</strong> Ideal para jazz y música moderna; sonido brillante y poderoso.</p>
+      </div>
+
+      <div class="boquilla-card" data-nombre="Denis Wick 4B" data-info="Copa profunda, diseño clásico británico." data-precio-dolares="70" data-precio-soles="266" data-precio-euros="67">
+        <img src="IMG/Denis Wick 4B.jpg" alt="Denis Wick 4B">
+        <h3>Denis Wick 4B</h3>
+        <p><strong>Características:</strong> Copa profunda, diseño clásico británico.</p>
+        <p><strong>Beneficio:</strong> Ofrece un tono cálido y redondo, ideal para orquestas y bandas sinfónicas.</p>
+      </div>
+
+      <div class="boquilla-card" data-nombre="Monette B2" data-info="Fabricación artesanal, copa ancha y balanceada." data-precio-dolares="120" data-precio-soles="456" data-precio-euros="114">
+        <img src="IMG/Monette B2.jpg" alt="Monette B2">
+        <h3>Monette B2</h3>
+        <p><strong>Características:</strong> Fabricación artesanal, copa ancha y balanceada.</p>
+        <p><strong>Beneficio:</strong> Sonido rico y resonante, usado por profesionales en jazz y clásico.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modalBoquilla" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalNombre"></h2>
+      <p id="modalInfo"></p>
+      <p><strong>Precio:</strong> $<span id="precioDolares"></span> | S/<span id="precioSoles"></span> | €<span id="precioEuros"></span></p>
+    </div>
+  </div>
+
+  <!-- SECCIÓN PREGUNTAS -->
+  <section id="preguntas" class="contenido">
+    <h2>Preguntas frecuentes</h2>
+    <p><strong>¿Depende la boquilla del sonido?</strong> Sí. Cada boquilla influye en el timbre y la comodidad del músico.</p>
+    <p><strong>¿Todas las boquillas son iguales?</strong> No. Cambian según la marca, el tamaño y la finalidad del sonido que buscas.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>🎺 Hecho con pasión musical por Moscoso | 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

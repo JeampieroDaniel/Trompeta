@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background-color: #000;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 15px 60px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.6em;
+  color: gold;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: gold;
+  text-shadow: 0 0 10px gold;
+}
+
+/* INICIO */
+.inicio {
+  height: 70vh;
+  background: radial-gradient(circle at center, #111 0%, #000 80%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 70px;
+  position: relative;
+}
+
+.texto-inicio { animation: slideIn 1.5s ease forwards; }
+.titulo-brillante {
+  font-size: 3em;
+  color: gold;
+  text-shadow: 0 0 15px gold;
+  animation: glow 3s infinite alternate ease-in-out;
+}
+.subtexto {
+  font-size: 1.2em;
+  color: #ccc;
+  margin: 15px 0;
+}
+.btn {
+  background: gold;
+  color: black;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #ffea00;
+  box-shadow: 0 0 15px gold;
+}
+
+/* ANIMACIONES */
+@keyframes glow {
+  from { text-shadow: 0 0 10px gold; }
+  to { text-shadow: 0 0 35px gold, 0 0 60px orange; }
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-80px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* CONTENIDO */
+.contenido { padding: 100px 15%; background-color: #111; }
+.contenido h2 { color: gold; margin-bottom: 10px; font-size: 2em; }
+.contenido p { line-height: 1.7; color: #ddd; margin-bottom: 15px; }
+
+/* BOQUILLAS */
+.boquillas-section { background: linear-gradient(180deg, #111 0%, #000 100%); padding-bottom: 120px; }
+.boquillas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+.boquilla-card {
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid gold;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  backdrop-filter: blur(3px);
+  cursor: pointer;
+}
+.boquilla-card:hover { transform: translateY(-10px); box-shadow: 0 0 25px gold; }
+.boquilla-card img { width: 100px; height: auto; margin-bottom: 10px; filter: drop-shadow(0 0 10px gold); }
+.boquilla-card h3 { color: gold; font-size: 1.4em; margin-bottom: 10px; }
+.boquilla-card p { color: #ddd; font-size: 0.95em; line-height: 1.6; }
+
+/* FOOTER */
+footer { text-align: center; background: #000; padding: 20px; color: #aaa; font-size: 0.9em; }
+
+/* SCROLL */
+.visible { opacity: 1 !important; transform: translateY(0) !important; transition: all 1s ease; }
+.contenido h2, .contenido p { opacity: 0; transform: translateY(30px); }
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+}
+.modal-content {
+  background-color: #111;
+  margin: 15% auto;
+  padding: 20px;
+  border: 2px solid gold;
+  border-radius: 20px;
+  width: 90%; max-width: 500px;
+  color: #fff;
+  text-align: center;
+}
+.modal-content h2 { color: gold; margin-bottom: 10px; }
+.modal-content p { margin-bottom: 10px; color: #ddd; }
+.close { color: gold; float: right; font-size: 28px; font-weight: bold; cursor: pointer; }
+.close:hover { color: #ffea00; }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) { .navbar { padding: 15px 40px; } .inicio { height: 60vh; padding-top:60px;} .contenido { padding:80px 10%;} .titulo-brillante { font-size:2.5em; } }
+@media (max-width: 768px) { .navbar { flex-direction: column; gap:10px; } .menu { flex-direction: column; gap:15px; } .contenido { padding:60px 5%; } .titulo-brillante { font-size:2em; } .boquilla-card img { width:80px; } }
+@media (max-width: 480px) { .titulo-brillante { font-size:1.6em; } .subtexto { font-size:1em; } .boquilla-card { padding:15px; } .boquilla-card img { width:70px; } .contenido { padding:50px 5%; } }
